@@ -1,1 +1,2 @@
-Welcome to the postco wiki!
+# Index
+* [[Template Configuration Reference]]
