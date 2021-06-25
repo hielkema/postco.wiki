@@ -1,1 +1,0 @@
-* [[Template Configuration Reference]]
